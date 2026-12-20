@@ -47,7 +47,7 @@ const dust = scene($("dust"), (g, w, h, t) => {
   g.globalAlpha = 1;
 }, r => { unit = r; const n = innerWidth < 700 ? 46 : 110; if (bits.length !== n) bits = Array.from({ length: n }, () => ({ x: Math.random(), y: Math.random(), z: .4 + Math.random() ** 3 * 2, v: .006 + Math.random() * .022, f: .2 + Math.random() * .6, p: Math.random() * 6.3, a: .35 + Math.random() * .6, warm: Math.random() < .42 })); });
 
-// Sound wave behind Aura Frequency 6
+// Sound wave above the Music heading
 const wave = scene($("wave"), (g, w, h, t) => {
   g.clearRect(0, 0, w, h); g.globalCompositeOperation = "lighter";
   for (let k = 0; k < 7; k++) {
