@@ -2,31 +2,142 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vorix Media HQ</title><meta name="description" content="Vorix Media HQ prepares and publishes gameplay videos for the Roblox game Hatch a Zombie Army.">
-<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Vorix Media HQ | The Future of Digital Media</title>
+<meta name="description" content="Vorix Media HQ is a next-generation digital media and entertainment brand combining artificial intelligence, creativity, gaming, music and digital storytelling.">
+<meta name="theme-color" content="#02040a">
+<link rel="canonical" href="https://vorixgamingstudios-gif.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Vorix Media HQ">
+<meta property="og:title" content="Vorix Media HQ | The Future of Digital Media"><meta property="og:description" content="Create. Innovate. Elevate.">
+<meta property="og:url" content="https://vorixgamingstudios-gif.github.io/"><meta property="og:image" content="https://vorixgamingstudios-gif.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Vorix Media HQ emblem above a city at night"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-64.png" sizes="64x64"><link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/michroma.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="module" src="site.js"></script>
 </head>
 <body>
-<header><a class="brand" href="index.html">VORIX <span>Media HQ</span></a><nav aria-label="Main"><a href="index.html">Home</a> <a href="terms.html">Terms of Service</a> <a href="privacy.html">Privacy Policy</a></nav></header>
-<main>
-<h1>Vorix Media HQ</h1>
-<p>Vorix Media HQ is the video tool behind the Roblox game <strong>Hatch a Zombie Army</strong>. It turns our own gameplay recordings into short vertical videos and helps us publish them on our official channels.</p>
-<h2>What it does</h2>
-<ul>
-<li>Finds exciting moments in our gameplay recordings.</li>
-<li>Cuts them into short vertical videos with on-screen text.</li>
-<li>Drafts titles, descriptions and hashtags with the help of AI.</li>
-<li>Sends a finished video to YouTube, or to our TikTok inbox, only after a person has approved it.</li>
-</ul>
-<h2>Who uses it</h2>
-<p>Vorix Media HQ runs on our own computer and is used by the Vorix team for our own accounts. There is no public sign-up, and this website does not ask for any login.</p>
-<h2>Our channels</h2>
-<ul>
-<li><a href="https://www.youtube.com/@VorixGStudios">YouTube: @VorixGStudios</a></li>
-<li><a href="https://www.tiktok.com/@vorixgamingstudios">TikTok: @vorixgamingstudios</a></li>
-</ul>
-<h2>Policies</h2>
-<p><a href="terms.html">Terms of Service</a><br><a href="privacy.html">Privacy Policy</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" id="bar">
+  <a class="mark" href="#home"><img src="img/emblem-96.webp" width="48" height="48" alt=""><span>VORIX <i>MEDIA HQ</i></span></a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav"><span class="lines" aria-hidden="true"></span>Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#gaming">Gaming</a><a href="#studio">AI Studio</a><a href="#music">Music</a><a href="#brands">Brands</a><a href="#social">Social</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <picture class="city"><source media="(max-width:700px)" srcset="img/city-tall.webp"><img src="img/city.webp" width="2560" height="1440" alt="" fetchpriority="high"></picture>
+  <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+  <div class="stage">
+    <div class="emblem" id="emblem">
+      <img src="img/emblem.webp" width="900" height="900" alt="Vorix Media HQ emblem: a steel and gold V with a crown, inside a blue ring" fetchpriority="high">
+      <canvas id="turn" width="900" height="900" aria-hidden="true"></canvas>
+    </div>
+    <img class="word" src="img/wordmark.webp" width="1400" height="511" alt="VORIX MEDIA HQ">
+    <h1>The future of digital&nbsp;media</h1>
+    <p class="slogan">Create. Innovate. Elevate.</p>
+    <p class="go"><a class="button" href="#brands">Explore our brands</a><a class="button quiet" href="https://www.roblox.com/share?code=abf7ceed1406c242beb4dfc05bb5e64f&amp;type=ExperienceDetails&amp;stamp=1797768689446">Play Hatch a Zombie Army</a></p>
+  </div>
+  <button class="still" id="still" aria-pressed="false" hidden>Pause motion</button>
+</section>
+
+<section class="about wrap" id="about">
+  <h2 data-rise>About Vorix</h2>
+  <p class="statement" data-rise>Vorix Media HQ is a next-generation digital media and entertainment brand combining artificial intelligence, creativity, gaming, music and digital storytelling to build <em>immersive experiences</em> and <em class="gold">powerful brands</em>.</p>
+  <div class="beliefs">
+    <div data-rise><h3>Create</h3><p>Original worlds, sound and stories, made under our own names.</p></div>
+    <div data-rise><h3>Innovate</h3><p>AI speeds up the craft. People decide what is worth releasing.</p></div>
+    <div data-rise><h3>Elevate</h3><p>We want each release to be better than the last, and true to its brand.</p></div>
+  </div>
+</section>
+
+<section class="gaming" id="gaming">
+  <div class="wrap split">
+    <div class="copy">
+      <h2 data-rise>Gaming &amp; Entertainment</h2>
+      <p class="big" data-rise>Creating worlds. Breaking boundaries.</p>
+      <p data-rise>Vorix Gaming Studios is our independent game studio. Its featured Roblox adventure is <strong>Hatch a Zombie Army</strong>: steal infected eggs, outrun what guards them, and hatch an army of your own.</p>
+      <p data-rise><a class="button gold" href="https://www.roblox.com/share?code=abf7ceed1406c242beb4dfc05bb5e64f&amp;type=ExperienceDetails&amp;stamp=1797768689446">Play on Roblox</a></p>
+    </div>
+    <a class="cover tilt" data-rise href="https://www.roblox.com/share?code=abf7ceed1406c242beb4dfc05bb5e64f&amp;type=ExperienceDetails&amp;stamp=1797768689446"><img src="img/hatch.webp" width="432" height="432" loading="lazy" alt="Hatch a Zombie Army cover art: a figure in a hazmat suit reaching over a glowing egg, surrounded by zombies"></a>
+  </div>
+  <ul class="modes wrap">
+    <li data-rise><img src="img/eggs.webp" width="840" height="630" loading="lazy" alt="A player carrying a giant crystal egg through the snow past a chained ice giant"><h3>The egg run</h3><p>Grab an egg in one of ten themed zones and get it home.</p></li>
+    <li data-rise><img src="img/road.webp" width="840" height="630" loading="lazy" alt="An armed buggy on a city street with a giant red titan close behind"><h3>Road Rage</h3><p>Drive, shoot and swerve while a titan tears up the city behind you.</p></li>
+    <li data-rise><img src="img/doors.webp" width="840" height="630" loading="lazy" alt="A tall creature standing in a dark laboratory hall"><h3>Back Doors</h3><p>A lift takes you down into a lab. Something there hunts by sight.</p></li>
+  </ul>
+</section>
+
+<section class="studio" id="studio">
+  <div class="wrap split flip">
+    <a class="phone tilt" data-rise href="https://www.youtube.com/shorts/Ii_yLKUT0CA"><img src="img/short.webp" width="540" height="960" loading="lazy" alt="Scene from our Road Rage video"><span>Watch on YouTube</span></a>
+    <div class="copy">
+      <h2 data-rise>AI Creative Studio</h2>
+      <p class="big" data-rise>Machine speed. Human judgment.</p>
+      <p data-rise>Our studio makes videos for our own brands. AI helps us find the best moments and draft the words. A person approves every video before it goes out.</p>
+      <ol class="path">
+        <li data-rise><b>Capture</b><span>We start from real recordings of our own games.</span></li>
+        <li data-rise><b>Discover</b><span>AI helps find the moments with the most energy.</span></li>
+        <li data-rise><b>Shape</b><span>Those moments become short vertical films.</span></li>
+        <li data-rise><b>Approve</b><span>A person checks each one, then we release it.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="music" id="music">
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <img class="disc" data-rise src="img/aura.webp" width="720" height="720" loading="lazy" alt="Aura Frequency 6 logo: a golden 6 crossed by glowing sound waves">
+    <h2 data-rise>Music &amp; Digital Sound</h2>
+    <p class="big" data-rise>Tune your frequency. Change your reality.</p>
+    <p data-rise>Aura Frequency 6 is our ambient music brand: long, immersive soundscapes for sleep, meditation, focus and quiet moments.</p>
+    <p class="go" data-rise><a class="button" href="https://www.youtube.com/@AuraFrequency6">Listen on YouTube</a><a class="button quiet" href="https://www.tiktok.com/@aurafrequency6">Follow on TikTok</a></p>
+  </div>
+</section>
+
+<section class="brands wrap" id="brands">
+  <h2 data-rise>Our Brands &amp; Projects</h2>
+  <div class="panels">
+    <a class="panel vgs" data-rise href="https://www.youtube.com/@VorixGStudios"><img src="img/vgs.webp" width="720" height="720" loading="lazy" alt="Vorix Gaming Studios logo"><span><b>Vorix Gaming Studios</b>Game studio</span></a>
+    <a class="panel haz" data-rise href="https://www.roblox.com/share?code=abf7ceed1406c242beb4dfc05bb5e64f&amp;type=ExperienceDetails&amp;stamp=1797768689446"><img src="img/hatch.webp" width="432" height="432" loading="lazy" alt="Hatch a Zombie Army logo"><span><b>Hatch a Zombie Army</b>Roblox game</span></a>
+    <a class="panel af6" data-rise href="https://www.youtube.com/@AuraFrequency6"><img src="img/aura.webp" width="720" height="720" loading="lazy" alt="Aura Frequency 6 logo"><span><b>Aura Frequency 6</b>Ambient music</span></a>
+  </div>
+  <div class="vision" data-rise>
+    <h3>Our vision</h3>
+    <p>We want Vorix to grow into a family of original worlds, music and stories that belong together. These are ambitions, not announcements. When something is ready, you will see it here.</p>
+  </div>
+</section>
+
+<section class="social wrap" id="social">
+  <h2 data-rise>Official Social Channels</h2>
+  <ul>
+    <li data-rise><a href="https://www.youtube.com/@VorixGStudios"><b>YouTube</b><span>Vorix Gaming Studios</span><i>@VorixGStudios</i></a></li>
+    <li data-rise><a href="https://www.tiktok.com/@vorixgamingstudios"><b>TikTok</b><span>Vorix Gaming Studios</span><i>@vorixgamingstudios</i></a></li>
+    <li data-rise><a href="https://www.youtube.com/@AuraFrequency6"><b>YouTube</b><span>Aura Frequency 6</span><i>@AuraFrequency6</i></a></li>
+    <li data-rise><a href="https://www.tiktok.com/@aurafrequency6"><b>TikTok</b><span>Aura Frequency 6</span><i>@aurafrequency6</i></a></li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <picture class="city"><img src="img/city.webp" width="2560" height="1440" loading="lazy" alt=""></picture>
+  <div class="wrap">
+    <h2 data-rise>Contact</h2>
+    <p class="big" data-rise>Talk to Vorix.</p>
+    <p data-rise>Questions about our games, music or channels? Write to us.</p>
+    <p data-rise><a class="mail" href="mailto:vorixgamingstudios@gmail.com">vorixgamingstudios<wbr>@gmail.com</a></p>
+  </div>
+</section>
 </main>
-<footer>Vorix Media HQ is run by Linnell West. Contact: <a href="mailto:vorixgamingstudios@gmail.com">vorixgamingstudios@gmail.com</a><br>Not affiliated with or endorsed by Google, YouTube, TikTok, Roblox or Groq.</footer>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="mark"><img src="img/emblem-96.webp" width="40" height="40" loading="lazy" alt=""><span>VORIX <i>MEDIA HQ</i></span></p>
+    <p class="links"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="technology.html">Publishing technology</a></p>
+    <p class="small">© 2026 Vorix Media HQ. Not affiliated with or endorsed by Google, YouTube, TikTok or Roblox.</p>
+  </div>
+</footer>
 </body>
 </html>
