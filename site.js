@@ -61,16 +61,21 @@ let wait; addEventListener("resize", () => { clearTimeout(wait); wait = setTimeo
 
 // The emblem turns with the pointer, and sways by itself. Frames load after the page is ready.
 const FRAMES = 29, MID = (FRAMES - 1) / 2;
-function turn() {
-  const images = Array.from({ length: FRAMES }, (_, i) => { const m = new Image(); m.src = `img/turn/${String(i).padStart(2, "0")}.webp`; return m; });
-  Promise.all(images.map(m => m.decode())).then(() => {
-    let at = MID;
-    scene($("turn"), (g, w, h, t) => {
-      at += (MID * (1 + Math.max(-1, Math.min(1, Math.sin(t * .55) * .42 + aim.x * .6))) - at) * .07;
-      g.clearRect(0, 0, w, h); g.drawImage(images[Math.round(at)], 0, 0, w, h);
-    }).draw(clock);
-    $("emblem").classList.add("live");
-  }).catch(() => {}); // the still picture stays
+async function frame(i) {
+  for (let t = 0; ; t++) {
+    const m = new Image(); m.src = `img/turn/${String(i).padStart(2, "0")}.webp${t ? "?" + t : ""}`;
+    try { await m.decode(); return m; } catch (e) { if (t === 3) throw e; await new Promise(r => setTimeout(r, 600 * (t + 1))); }
+  }
+}
+async function turn() {
+  const images = []; // one at a time: asking for all at once made the host refuse some
+  try { for (let i = 0; i < FRAMES; i++) images.push(await frame(i)); } catch { return; } // the still picture stays
+  let at = MID;
+  scene($("turn"), (g, w, h, t) => {
+    at += (MID * (1 + Math.max(-1, Math.min(1, Math.sin(t * .55) * .42 + aim.x * .6))) - at) * .07;
+    g.clearRect(0, 0, w, h); g.drawImage(images[Math.round(at)], 0, 0, w, h);
+  }).draw(clock);
+  $("emblem").classList.add("live");
 }
 if (!calm && !navigator.connection?.saveData) document.readyState === "complete" ? turn() : addEventListener("load", turn);
 
